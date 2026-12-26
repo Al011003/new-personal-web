@@ -9,11 +9,21 @@ const socialLinks = [
   { href: "", label: "Email", icon: "/images/icons/email.svg" },
 ];
 
-const currentWork = {
-  logo: "/images/logo-lkpp.png",
-  role: "Data Engineer",
-  company: "LKPP",
-};
+function CompanyLogo() {
+  return (
+    <a
+      href="#experience"
+      aria-label="Data Engineer at LKPP, see experience"
+      className="ml-1 pl-4 border-l border-ink3/40 flex items-center"
+    >
+      <img
+        src="/images/logo-lkpp.png"
+        alt="LKPP"
+        className="h-10 sm:h-12 w-auto max-w-none"
+      />
+    </a>
+  );
+}
 
 export default function Hero() {
   const heroRef = useRef<HTMLElement>(null);
@@ -131,7 +141,7 @@ export default function Hero() {
             </div>
 
             <div
-              className="fade-up flex gap-3"
+              className="fade-up flex items-center gap-3"
               style={{ transitionDelay: "350ms" }}
             >
               {socialLinks.map((s) => (
@@ -157,28 +167,7 @@ export default function Hero() {
                   />
                 </a>
               ))}
-            </div>
-          </div>
-        </div>
-
-        {/* RIGHT – current work card */}
-        <div className="absolute right-16 xl:right-24 top-1/2 -translate-y-1/2 z-10">
-          <div
-            className="fade-up bg-white border border-border rounded-2xl px-4 py-3 flex items-center gap-3 shadow-sm"
-            style={{ transitionDelay: "400ms" }}
-          >
-            <img
-              src={currentWork.logo}
-              alt={currentWork.company}
-              className="w-9 h-9 object-contain flex-shrink-0"
-            />
-            <div>
-              <p className="text-[13px] font-medium text-ink leading-tight">
-                {currentWork.role}
-              </p>
-              <p className="text-[11px] text-ink3 mt-0.5">
-                {currentWork.company}
-              </p>
+              <CompanyLogo />
             </div>
           </div>
         </div>
@@ -248,7 +237,7 @@ export default function Hero() {
             </div>
 
             <div
-              className="fade-up flex gap-3"
+              className="fade-up flex items-center gap-3"
               style={{ transitionDelay: "290ms" }}
             >
               {socialLinks.map((s) => (
@@ -274,6 +263,7 @@ export default function Hero() {
                   />
                 </a>
               ))}
+              <CompanyLogo />
             </div>
           </div>
 
@@ -299,22 +289,6 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Current work card */}
-        <div className="flex justify-center py-5 border-t border-border">
-          <div className="bg-white border border-border rounded-2xl px-4 py-3 flex items-center gap-3 shadow-sm">
-            <img
-              src={currentWork.logo}
-              alt={currentWork.company}
-              className="w-8 h-8 object-contain flex-shrink-0"
-            />
-            <div>
-              <p className="text-[13px] font-medium text-ink leading-tight">
-                {currentWork.role}
-              </p>
-              <p className="text-[11px] text-ink3">{currentWork.company}</p>
-            </div>
-          </div>
-        </div>
       </div>
 
       {/* ════════════════════════════════
@@ -376,21 +350,6 @@ export default function Hero() {
             </p>
           </div>
 
-          {/* Current work card */}
-          <div className="bg-white border border-border rounded-2xl px-4 py-2.5 flex items-center gap-2.5 shadow-sm mb-5">
-            <img
-              src={currentWork.logo}
-              alt={currentWork.company}
-              className="w-7 h-7 object-contain flex-shrink-0"
-            />
-            <div className="text-left">
-              <p className="text-[12px] font-medium text-ink leading-tight">
-                {currentWork.role}
-              </p>
-              <p className="text-[10px] text-ink3">{currentWork.company}</p>
-            </div>
-          </div>
-
           <div
             className="fade-up flex flex-wrap gap-2 justify-center mb-5"
             style={{ transitionDelay: "200ms" }}
@@ -425,7 +384,7 @@ export default function Hero() {
           </div>
 
           <div
-            className="fade-up flex gap-3 justify-center"
+            className="fade-up flex items-center gap-3 justify-center"
             style={{ transitionDelay: "300ms" }}
           >
             {socialLinks.map((s) => (
@@ -451,6 +410,7 @@ export default function Hero() {
                 />
               </a>
             ))}
+            <CompanyLogo />
           </div>
         </div>
       </div>

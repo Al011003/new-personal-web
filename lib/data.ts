@@ -8,34 +8,14 @@ export const personal = {
   email: "alfarhad2003@gmail.com",
   phone: "082384965056",
   tagline: "Building the pipeline behind the insight.",
-  bio: "Data Engineer crafting robust backends and turning raw data into decisions.",
+  bio: "I build the warehouse pipelines, lineage, and quality checks that make government procurement data usable.",
   bioLong:
-    "Recent Information Technology graduate from Telkom University with a strong foundation in backend systems, database design, and data pipeline development. Experienced in Golang, Python, and SQL for building scalable RESTful APIs and managing structured data workflows.",
+    "I'm a Data Engineer at LKPP, Indonesia's National Public Procurement Agency. I work on the internal data warehouse from end to end: pulling data from APIs, databases, and files, modeling it from staging to datamart, and delivering it for the Satu Data portal.",
   bioLong2:
-    "IEEE-published researcher with hands-on experience in end-to-end data processing — from raw ingestion to predictive modeling. Actively expanding expertise in modern data engineering tools including Apache Airflow, dbt, and cloud-based data platforms.",
+    "Most of my recent work is about making that data trustworthy: column-level lineage and data quality in OpenMetadata, an app that monitors data availability, and an Iceberg lakehouse with Trino and Spark. I graduated Summa Cumlaude in Information Technology from Telkom University and am first author of an IEEE-published paper.",
   linkedin: "https://linkedin.com/in/al-farhad",
   github: "https://github.com/Al011003",
-  roles: [
-    {
-      icon: "🦫",
-      title: "Backend Engineer",
-      sub: "Go · REST · Microservices",
-      bg: "#e8f0ff",
-    },
-    {
-      icon: "🐍",
-      title: "Data Engineer",
-      sub: "Pipelines · ETL · SQL",
-      bg: "#fef3e2",
-    },
-    {
-      icon: "📊",
-      title: "Data Analyst",
-      sub: "Python · Insight · Viz",
-      bg: "#fde8e8",
-    },
-  ],
-  tags: ["Go", "Python", "SQL", "IEEE Published"],
+  tags: ["PostgreSQL", "Airflow", "Trino", "OpenMetadata", "Python"],
   stats: [
     { num: "3.97", label: "GPA / 4.00" },
     { num: "6+", label: "Projects Built" },
@@ -44,128 +24,223 @@ export const personal = {
   ],
 };
 
-// Perubahan dari data lo — ganti react → azure di orbit, tambah iconUrl azure
-
-// orbit ring2: ganti ini:
-// { icon: "react", label: "React", ring: 2, angle: 103 },
-// jadi:
-// { icon: "azure", label: "Azure", ring: 2, angle: 103 },
-
-// iconUrl: hapus react, tambah azure:
-// azure: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg",
-
-// ================================
-// FULL DATA UPDATED (copy-paste ke lib/data.ts lo):
-// ================================
+export const currentWork = {
+  logo: "/images/logo-lkpp.png",
+  companyFull: "LKPP, Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah",
+  status: "Currently working as",
+  role: "Data Engineer",
+  unit: "Center for Data and Information (Pusdatin), National Public Procurement Agency",
+  layers: ["Staging", "Raw", "Core", "Datamart"],
+};
 
 export const skills = {
   proficiencies: [
-    { label: "Data Engineering & ETL", pct: 90 },
-    { label: "Python / Analytics", pct: 88 },
-    { label: "SQL / Databases", pct: 87 },
-    { label: "Backend (Golang)", pct: 85 },
-    { label: "Data Visualization", pct: 75 },
+    { label: "SQL / PostgreSQL", pct: 90 },
+    { label: "ETL & Orchestration (Airflow)", pct: 90 },
+    { label: "Python", pct: 88 },
+    { label: "Lineage & Data Quality (OpenMetadata)", pct: 80 },
+    { label: "Lakehouse (Trino, Iceberg, Spark)", pct: 75 },
   ],
   categories: [
-    { name: "Programming", items: ["Python", "Golang", "SQL", "JavaScript"] },
     {
       name: "Data Engineering",
       items: [
-        "ETL",
-        "Data Pipeline",
-        "Feature Engineering",
-        "EDA",
-        "XGBoost",
-        "Pandas",
-        "Azure",
-        "AWS",
-      ],
-    },
-    {
-      name: "Backend & Database",
-      items: [
-        "RESTful API",
-        "MySQL",
-        "DuckDB",
-        "Schema Design",
-        "Query Optimization",
-      ],
-    },
-    {
-      name: "Tools & Infrastructure",
-      items: [
-        "Git",
-        "Postman",
-        "VS Code",
-        "Google Colab",
-        "Power BI",
-        "Excel",
         "Apache Airflow",
-        "dbt",
-        "BigQuery",
-        "Docker",
+        "PostgreSQL",
+        "ETL / ELT",
+        "Data Warehouse Modeling",
+        "Query Optimization",
+        "Pandas",
       ],
+    },
+    {
+      name: "Lakehouse",
+      items: ["Trino", "Apache Iceberg", "Apache Spark", "MinIO", "DuckDB"],
+    },
+    {
+      name: "Governance & Analytics",
+      items: [
+        "OpenMetadata",
+        "Data Lineage",
+        "Data Quality",
+        "Power BI",
+      ],
+    },
+    {
+      name: "Languages & Tools",
+      items: ["Python", "SQL", "Go", "FastAPI", "Docker", "Git", "Linux"],
     },
   ],
   orbit: [
-    // ring 1 (inner) – 4 items
-    { icon: "duckdb", label: "DuckDB", ring: 1, angle: 0 },
-    { icon: "go", label: "Go", ring: 1, angle: 90 },
-    { icon: "postgresql", label: "PostgreSQL", ring: 1, angle: 180 },
-    { icon: "mysql", label: "MySQL", ring: 1, angle: 270 },
-    // ring 2 (outer) – 7 items
-    { icon: "kafka", label: "Kafka", ring: 2, angle: 0 },
+    // ring 1 (inner)
+    { icon: "postgresql", label: "PostgreSQL", ring: 1, angle: 0 },
+    { icon: "airflow", label: "Airflow", ring: 1, angle: 90 },
+    { icon: "trino", label: "Trino", ring: 1, angle: 180 },
+    { icon: "spark", label: "Spark", ring: 1, angle: 270 },
+    // ring 2 (outer)
+    { icon: "minio", label: "MinIO", ring: 2, angle: 0 },
     { icon: "docker", label: "Docker", ring: 2, angle: 51 },
-    { icon: "azure", label: "Azure", ring: 2, angle: 103 }, // ← ganti dari react
+    { icon: "powerbi", label: "Power BI", ring: 2, angle: 103 },
     { icon: "git", label: "Git", ring: 2, angle: 154 },
-    { icon: "airflow", label: "Airflow", ring: 2, angle: 206 },
-    { icon: "powerbi", label: "Power BI", ring: 2, angle: 257 },
+    { icon: "fastapi", label: "FastAPI", ring: 2, angle: 206 },
+    { icon: "duckdb", label: "DuckDB", ring: 2, angle: 257 },
     { icon: "pandas", label: "Pandas", ring: 2, angle: 309 },
   ],
   marquee: [
-    "Python",
-    "Golang",
-    "SQL",
-    "Apache Kafka",
-    "Docker",
     "PostgreSQL",
-    "MySQL",
-    "FastAPI",
-    "XGBoost",
-    "Pandas",
-    "Power BI",
-    "dbt",
     "Airflow",
-    "BigQuery",
+    "Trino",
+    "Iceberg",
+    "Spark",
+    "MinIO",
+    "OpenMetadata",
+    "Power BI",
+    "Python",
+    "SQL",
+    "DuckDB",
+    "FastAPI",
+    "Docker",
+    "Pandas",
     "Git",
-    "Azure",
   ],
 };
 
 export const iconUrl: Record<string, string> = {
-  python:
-    "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
-  go: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg",
-  postgresql:
-    "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
-  kafka:
-    "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg",
-  docker:
-    "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
-  azure:
-    "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg", // ← baru
-  git: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+  python: "/images/icons/tech/python.svg",
+  postgresql: "/images/icons/tech/postgresql.svg",
+  airflow: "/images/icons/tech/airflow.svg",
+  trino: "/images/icons/tech/trino.svg",
+  spark: "/images/icons/tech/spark.svg",
+  minio: "/images/icons/tech/minio.svg",
+  docker: "/images/icons/tech/docker.svg",
   powerbi: "/images/bi.png",
-  pandas:
-    "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg",
-  airflow:
-    "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg",
-  mysql:
-    "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+  git: "/images/icons/tech/git.svg",
+  fastapi: "/images/icons/tech/fastapi.svg",
+  pandas: "/images/icons/tech/pandas.svg",
   duckdb: "/images/db.png",
 };
 
-export const projects = [
+export type Project = {
+  id: string;
+  title: string;
+  shortDesc: string;
+  desc: string;
+  period: string;
+  image: string;
+  emoji: string;
+  bg: string;
+  role: string;
+  /** Work done at LKPP: shown as featured, no public repo */
+  internal?: boolean;
+  repo?: { label: string; url: string }[];
+  highlights: string[];
+  badges: string[];
+};
+
+export const projects: Project[] = [
+  {
+    id: "data-availability-monitoring",
+    title: "Data Availability Monitoring",
+    shortDesc:
+      "A web app that shows which datasets have reached the warehouse, for which years, and how far each unit is from its target.",
+    desc: "LKPP keeps an inventory of the data every unit is expected to provide. This app tracks how much of it is actually available in the data warehouse, per year, per producer, and per source application. Teams manage the inventory in the app itself, import updates from Excel, and follow progress against yearly targets. I built the backend, the frontend, and the documentation.",
+    period: "Oct 2026 – Dec 2026",
+    image: "/images/covers/dam.svg",
+    emoji: "",
+    bg: "#E9ECF1",
+    role: "Full Stack Developer",
+    internal: true,
+    highlights: [
+      "FastAPI backend and Reflex frontend, both in Python, organized with Clean Architecture",
+      "3,563 automated tests passing in the October 2026 test report, with 100% backend statement coverage",
+      "Activity log chained with SHA-256 hashes, so tampering can be detected from the UI",
+      "Refresh token rotation with reuse detection, and tokens that never reach the browser",
+      "Role-based permissions, Excel import with preview, and configurable columns",
+      "User guide, technical guide, and a database inventory generated from the schema",
+    ],
+    badges: ["Python", "FastAPI", "Reflex", "PostgreSQL", "Docker"],
+  },
+  {
+    id: "openmetadata-lineage",
+    title: "Warehouse Lineage in OpenMetadata",
+    shortDesc:
+      "Scripts that read the warehouse SQL and trace every datamart column back to its source.",
+    desc: "It was hard to answer a simple question: where does this datamart column come from? Instead of drawing lineage by hand, I wrote three scripts that read the SQL files and Airflow DAGs in the repository, work out the table and column relationships, and send them to OpenMetadata. Nothing has to be installed in the running pipelines.",
+    period: "Nov 2026 – Dec 2026",
+    image: "/images/covers/lineage.svg",
+    emoji: "",
+    bg: "#E9ECF1",
+    role: "Data Engineer",
+    internal: true,
+    highlights: [
+      "1,117 SQL files parsed without failures",
+      "1,518 table-level edges and about 15,700 column pairs mapped",
+      "Covers source databases, APIs, object storage, and SFTP, not only warehouse tables",
+      "Compared Marquez / OpenLineage first, then settled on OpenMetadata as the single place for lineage",
+    ],
+    badges: ["Python", "OpenMetadata", "Airflow", "SQL"],
+  },
+  {
+    id: "data-quality-airflow",
+    title: "Data Quality from Airflow",
+    shortDesc:
+      "Quality checks in OpenMetadata that Airflow can start as soon as a table finishes loading.",
+    desc: "Loading a table successfully does not mean its data is right. I designed an integration where Airflow starts a table's quality checks in OpenMetadata through its API, waits for the outcome, and reads back the results. Checks sit on a side branch, so a failed test is reported without holding up the rest of the pipeline. It was piloted on one employee-data table before being prepared for the rest of that DAG.",
+    period: "Dec 2026",
+    image: "/images/covers/dq.svg",
+    emoji: "",
+    bg: "#E9ECF1",
+    role: "Data Engineer",
+    internal: true,
+    highlights: [
+      "718 test cases created through the REST API for 82 tables in the first DAG",
+      "Checks for nulls, uniqueness, formats, column counts, and custom SQL rules",
+      "Non-blocking by design: downstream loads continue when a test fails",
+      "Dedicated service account limited to the permissions it needs",
+      "A wider catalog of 7,301 proposed tests across 29 DAGs, prepared for review",
+    ],
+    badges: ["Airflow", "OpenMetadata", "Python", "REST API"],
+  },
+  {
+    id: "warehouse-pipelines",
+    title: "Warehouse Pipelines and Core Layer",
+    shortDesc:
+      "Airflow pipelines that carry procurement data from source files and APIs to ready-to-use datamarts.",
+    desc: "The warehouse moves data through four layers: staging, raw, core, and datamart. I built pipelines for file-based data requests and new procurement APIs, modeled procurement plan transactions in the core layer, and exported datamarts to MinIO for downstream use.",
+    period: "Aug 2026 – Nov 2026",
+    image: "/images/covers/warehouse.svg",
+    emoji: "",
+    bg: "#E9ECF1",
+    role: "Data Engineer",
+    internal: true,
+    highlights: [
+      "Ingestion from SFTP, Excel, and procurement APIs into a typed PostgreSQL warehouse",
+      "Core tables for procurement plans, with up to 3.7 million rows each",
+      "Index lookups measured about 200x faster than a full scan, using EXPLAIN ANALYZE with a warm cache",
+      "Rule for picking the valid version of duplicated tenders, checked against the public portal for all 110 cases",
+    ],
+    badges: ["Airflow", "PostgreSQL", "MinIO", "SQL", "Python"],
+  },
+  {
+    id: "lakehouse-study",
+    title: "Lakehouse or PostgreSQL?",
+    shortDesc:
+      "An Iceberg lakehouse setup, and a study of when a distributed stack is worth its cost.",
+    desc: "I set up an Iceberg lakehouse with MinIO, Trino, and Spark, then asked whether the warehouse needs it yet. The study compares published ClickBench results across engines and turns them into a recommendation: at the current scale, most of the speed comes from columnar storage, which PostgreSQL can also use. Keep PostgreSQL as the core, use the lakehouse for open datamarts and archives, and scale out once clear limits are reached.",
+    period: "Sep 2026 – Dec 2026",
+    image: "/images/covers/lakehouse.svg",
+    emoji: "",
+    bg: "#E9ECF1",
+    role: "Data Engineer",
+    internal: true,
+    highlights: [
+      "Lakehouse environment with MinIO storage, Trino for queries, and Spark for batch jobs",
+      "Datamart tables partitioned in Trino",
+      "Engine comparison based on ClickBench: 100 GB, 43 queries, same machine size",
+      "Four-stage roadmap with thresholds for when to move to a distributed stack",
+    ],
+    badges: ["Trino", "Iceberg", "Spark", "MinIO", "PostgreSQL"],
+  },
   {
     id: "financial-prediction",
     title: "Financial Profitability Prediction",
@@ -387,8 +462,27 @@ export const education = {
 
 export const experience = [
   {
+    company: "LKPP – National Public Procurement Agency",
+    image: "/images/logo-lkpp.png",
+    logo: true,
+    role: "Data Engineer",
+    period: "2026 – Present",
+    location: "Jakarta, Indonesia",
+    type: "Current",
+    color: "#ffffff",
+    points: [
+      "Build Airflow pipelines that bring data from APIs, databases, and files into a four-layer PostgreSQL warehouse, then export datamarts to MinIO.",
+      "Mapped table and column lineage for the warehouse in OpenMetadata by parsing 1,117 SQL files.",
+      "Designed data quality checks in OpenMetadata that Airflow can trigger after each load, starting with 718 test cases on 82 tables.",
+      "Built and handed over a data availability monitoring app with FastAPI and Reflex.",
+      "Set up an Iceberg lakehouse with Trino and Spark, and wrote the study comparing it with PostgreSQL.",
+    ],
+    badges: ["PostgreSQL", "Airflow", "Trino", "Iceberg", "OpenMetadata", "Python"],
+  },
+  {
     company: "PT. Permodalan Nasional Madani (Persero)",
     image: "/images/pnm-logo.jpg",
+    logo: false,
     role: "Back-end Developer",
     period: "Jul 2025 – Dec 2025",
     location: "Jakarta, Indonesia",

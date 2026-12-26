@@ -61,7 +61,7 @@ function OrbitRing({
               <img
                 src={src}
                 alt={item.label}
-                className="w-6 h-6 object-contain select-none"
+                className="w-7 h-7 object-contain select-none"
                 draggable={false}
               />
             ) : (

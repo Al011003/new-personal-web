@@ -62,7 +62,7 @@ export default function Contact() {
           style={{ transitionDelay: "120ms" }}
         >
           Open to full-time roles, freelance projects, or simply a conversation
-          about data & backend engineering.
+          about data engineering.
         </p>
 
         <div

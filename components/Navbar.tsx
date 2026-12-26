@@ -6,6 +6,7 @@ const links = [
   { href: '#about', label: 'About' },
   { href: '#projects', label: 'Projects' },
   { href: '#skills', label: 'Skills' },
+  { href: '#education', label: 'Education' },
   { href: '#experience', label: 'Experience' },
   { href: '#contact', label: 'Contact' },
 ]
@@ -22,15 +23,15 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 px-6 md:px-10 transition-all duration-300 ${
         scrolled
           ? 'bg-[rgba(245,243,238,0.75)] backdrop-blur-xl border-b border-[rgba(232,229,223,0.8)] shadow-sm'
           : 'bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-10 h-16 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto h-16 flex items-center justify-between">
         {/* Logo */}
-        <a href="#home" className="font-display text-xl font-bold text-ink tracking-tight">
+        <a href="#home" className="font-display text-2xl font-bold text-ink tracking-tight">
           al.
         </a>
 
@@ -70,7 +71,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="md:hidden bg-[rgba(245,243,238,0.97)] backdrop-blur-xl border-t border-border px-6 py-6 flex flex-col gap-5">
+        <div className="md:hidden bg-[rgba(245,243,238,0.97)] backdrop-blur-xl border-t border-border -mx-6 px-6 py-6 flex flex-col gap-5">
           {links.map((l) => (
             <a
               key={l.href}

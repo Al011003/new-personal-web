@@ -17,8 +17,8 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: 'Alfarhad Maulana – Data Engineer',
-  description: 'Data Engineer crafting robust backends and turning raw data into decisions. IEEE-published, Telkom University graduate.',
-  keywords: ['Data Engineer', 'Backend Developer', 'Golang', 'Python', 'ETL', 'Jakarta'],
+  description: 'Data Engineer at LKPP building data warehouse pipelines, lineage, and data quality. IEEE-published, Telkom University graduate.',
+  keywords: ['Data Engineer', 'Data Warehouse', 'Airflow', 'Trino', 'PostgreSQL', 'OpenMetadata', 'Jakarta'],
   openGraph: {
     title: 'Alfarhad Maulana – Data Engineer',
     description: 'Building the pipeline behind the insight.',

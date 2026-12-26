@@ -17,6 +17,7 @@ module.exports = {
         ink2: '#4A4740',
         ink3: '#9A9690',
         accent: '#2563EB',
+        navy: '#1E2F4F',
         border: '#E8E5DF',
       },
       animation: {

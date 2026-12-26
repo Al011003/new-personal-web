@@ -42,15 +42,14 @@ export default function Experience() {
             >
               <div className="grid grid-cols-1 md:grid-cols-[280px_1fr] lg:grid-cols-[360px_1fr]">
                 {/* LEFT – visual panel (the "image" side) */}
-                <div className="relative min-h-[260px] md:min-h-[340px] overflow-hidden">
+                <div className="relative min-h-[260px] md:min-h-[340px] overflow-hidden md:border-r border-border">
                   <Image
                     src={exp.image}
                     alt={exp.company}
                     fill
-                    className="object-cover"
+                    sizes="(min-width: 1024px) 360px, 100vw"
+                    className={exp.logo ? "object-contain p-9" : "object-cover"}
                   />
-
-                  {/* optional overlay */}
 
                   {/* type badge */}
                   <span className="absolute top-4 right-4 bg-white/80 backdrop-blur-sm text-ink2 text-[11px] px-3 py-1.5 rounded-full border border-white/60 z-10">
@@ -106,16 +105,6 @@ export default function Experience() {
               </div>
             </div>
           ))}
-
-          {/* "More coming" placeholder */}
-          <div
-            className="fade-up border-2 border-dashed border-border rounded-3xl p-10 text-center"
-            style={{ transitionDelay: `${experience.length * 100}ms` }}
-          >
-            <p className="text-ink3 text-[14px]">
-              More experiences coming soon · Currently open to new opportunities
-            </p>
-          </div>
         </div>
       </div>
     </section>

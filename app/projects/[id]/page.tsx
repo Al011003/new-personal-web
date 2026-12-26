@@ -232,6 +232,17 @@ function RepoButton({
   );
 }
 
+// ── Note for work that has no public repo ────────────────────────────────────
+
+function InternalNote() {
+  return (
+    <p className="rounded-2xl border border-border px-5 py-3.5 text-[13px] leading-relaxed text-ink2">
+      Internal LKPP project. The code is not public, and the cover is an
+      illustration rather than a screenshot.
+    </p>
+  );
+}
+
 // ── Main component ───────────────────────────────────────────────────────────
 
 export default function ProjectDetail({ params }: { params: { id: string } }) {
@@ -356,6 +367,8 @@ export default function ProjectDetail({ params }: { params: { id: string } }) {
             </div>
           </div>
 
+          {p.internal && <InternalNote />}
+
           {/* Repo buttons — mobile */}
           {p.repo?.map((r) => (
             <RepoButton
@@ -469,6 +482,8 @@ export default function ProjectDetail({ params }: { params: { id: string } }) {
                   <p className="text-[13px] font-medium text-ink">{p.period}</p>
                 </div>
               </div>
+
+              {p.internal && <InternalNote />}
 
               {/* Repo buttons — desktop */}
               <div className="flex flex-col gap-2">
